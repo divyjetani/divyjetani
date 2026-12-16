@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/divyjetani"><img src="https://img.shields.io/badge/LinkedIn-divyjetani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/divyjetani"><img src="https://img.shields.io/badge/LeetCode-divyjetani-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=111111" alt="LeetCode" /></a>
   <a href="https://discord.com/users/divy0764"><img src="https://img.shields.io/badge/Discord-divy0764-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=111111" alt="Discord" /></a>
-  <a href="mailto:divyjetani@influ.co.in"><img src="https://img.shields.io/badge/Email-divyjetani@influ.co.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111" alt="Email" /></a>
+  <a href="mailto:divyjetani2005@gmail.com"><img src="https://img.shields.io/badge/Email-divyjetani2005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111" alt="Email" /></a>
 </p>
 
 <br />
@@ -391,8 +391,6 @@ An AI river health intelligence system, from problem framing to model evaluation
   <img src="https://leetcard.jacoblin.cool/divyjetani?theme=dark&font=Inter&border=0&radius=12" height="170" alt="LeetCode stats" />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=divyjetani&bg_color=0F0F0F&color=CFCFCF&line=F5A524&point=FFC24D&area=true&area_color=F5A524&title_color=FFFFFF&hide_border=true&radius=12" width="100%" alt="Contribution graph" />
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/divyjetani/divyjetani/output/github-contribution-grid-snake.svg#gh-light-mode-only" width="100%" alt="Contribution snake" />
   <img src="https://raw.githubusercontent.com/divyjetani/divyjetani/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" width="100%" alt="Contribution snake" />
@@ -400,6 +398,6 @@ An AI river health intelligence system, from problem framing to model evaluation
 
 <br />
 
-<a href="mailto:divyjetani@influ.co.in">
-  <img src="https://divy.influ.co.in/readme/footer.svg" width="100%" alt="Let's build something. divyjetani@influ.co.in" />
+<a href="mailto:divyjetani2005@gmail.com">
+  <img src="https://divy.influ.co.in/readme/footer.svg" width="100%" alt="Let's build something. divyjetani2005@gmail.com" />
 </a>
